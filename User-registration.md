@@ -1,6 +1,4 @@
 
-***
-
 ### 1. Select "Register" from login form:
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/register1.png" width="50%" height="50%"/>
