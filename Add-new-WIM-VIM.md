@@ -17,9 +17,15 @@
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM4.png" width="70%" height="70%" />
 
 ## Add new VIM
+ 
+### 1. Select "Add VIM" button.
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addVIM1.png" width="70%" height="70%" />
 
+### 2. Fill all the fields of the "New VIM" form and press "Save".
+
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addVIM2.png" width="70%" height="70%" />
+
+### 3. Check that the new VIM is listed in the "VIM/WIM Settings" page.
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addVIM3.png" width="70%" height="70%" />
