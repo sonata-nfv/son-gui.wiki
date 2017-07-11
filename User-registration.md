@@ -1,5 +1,5 @@
-## User registration procedure:
 
+***
 
 ### 1. Select "Register" from login form:
 
