@@ -1,3 +1,7 @@
-Welcome to the son-gui wiki!
+<p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/sonata_logo_400px.png" /></p>
 
-[[Features]]
+# Sonata Service Platform GUI 
+* [[User registration]] 
+* [[User login]] 
+* [[Add new WIM/VIM]]
+
