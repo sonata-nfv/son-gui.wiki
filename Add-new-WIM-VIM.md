@@ -1,10 +1,18 @@
 ## Add new WIM
 
+### 1. Login and select "WIM/VIM Settings" form main menu.
+
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM_VIM.png" width="70%" height="70%" />
+
+### 2. Select "Add WIM" button.
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM2.png" width="70%" height="70%" />
 
+### 3. Fill all the fields of the "New WIM" form and press "Save".
+
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM3.png" width="70%" height="70%" />
+
+### 4. Check that the new WIM is listed in the "VIM/WIM Settings" page.
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM4.png" width="70%" height="70%" />
 
