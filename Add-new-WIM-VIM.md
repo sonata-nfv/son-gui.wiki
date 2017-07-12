@@ -31,3 +31,6 @@
 ### 3. Check that the new VIM is listed in the "VIM/WIM Settings" page.
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addVIM3.png" width="70%" height="70%" />
+
+# Next Step
+[Package on boarding](https://github.com/sonata-nfv/son-gkeeper/wiki/Package-on-boarding-feature)
