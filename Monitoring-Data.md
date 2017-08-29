@@ -16,14 +16,16 @@ As shown in next figure, the administrator is able to check the performance of t
 
 Sonata GUI provides a reconfiguration mechanism which gives the user the ability to create new graphs based on metrics of his choice. Is it shown in next figures, user can add a new chart following the steps:
 
-a. Click on the 'add chart' button  
+
+### a. Click on the 'add chart' button  
+
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/add_chart.png" width="25%" height="25%" />
 
-b. Select chart characteristics (metric, time duration etc) 
+### b. Select chart characteristics (metric, time duration etc) 
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/chart_conf.png" width="25%" height="25%" />
 
-New chart
+### New chart
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/new_chart.png" width="25%" height="25%" />
 
