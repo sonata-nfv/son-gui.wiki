@@ -3,5 +3,10 @@
 # Sonata Service Platform GUI 
 * [[User registration]] 
 * [[User login]] 
+* [[Catalogs]] 
 * [[Add new WIM/VIM]]
+* [[Monitoring Data]] 
+* [[Key Performance Indicators]]
+
+
 
