@@ -2,7 +2,7 @@
 
 # Sonata Service Platform GUI 
 * [[Introduction]] 
-* [[Build and Run]] 
+* [[Build and Install]] 
 * [[Usage]] 
 
 
