@@ -1,4 +1,4 @@
-# View catalogs 
+ 
 As shown in the following screenshots, the developer/administrator is able to view information about all the available packages and also the deployed Services/Functions in Sonata platform. 
      
 ### 1.  Deployed Services 
