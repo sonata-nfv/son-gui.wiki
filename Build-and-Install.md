@@ -1,4 +1,4 @@
-# Installation
+
 
 The Sonata GUI can be installed either as part of the Service Platform by executing the son-install script (recommended) or using the source code. 
 
