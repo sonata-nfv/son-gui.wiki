@@ -1,4 +1,4 @@
-## Add new WIM
+
 
 ### 1. Login and select "WIM/VIM Settings" form main menu.
 
