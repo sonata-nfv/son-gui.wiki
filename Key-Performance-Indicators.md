@@ -1,4 +1,4 @@
-# KPIs
+
 
 GUI presents information about key metrics and key performance indicators (KPIs) of the gatekeeper, which can provide recommendations for action to the system. Currently, KPIs include measurements about the registered users, the upload packages, number of performed HTTTP requests per method etc. The user can access this information by clicking on KPIs menu. Next, in order to get the more details, he can choose a KPI box by clicking on it.   
 
