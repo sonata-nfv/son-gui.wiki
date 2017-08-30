@@ -1,4 +1,4 @@
-# Usage
+
 This section describes the main features of the Sonata Graphical User Interface (GUI) 
 
 * [[User registration]] 
