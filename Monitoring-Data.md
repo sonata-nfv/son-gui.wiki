@@ -1,4 +1,4 @@
-# View Monitoring Data
+
 GUI provides monitoring data related to the components comprising the Sonata service platform and also the deployed VNFs. This information is organized in two views (named 'Service platform' and 'VNFs' ) under the Monitoring menu. 
 
 ### 1. Service platform Data
