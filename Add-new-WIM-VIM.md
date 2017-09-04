@@ -1,6 +1,6 @@
 
 
-### 1. Login and select "WIM/VIM Settings" form main menu.
+### 1. Login and select "WIM/VIM Settings" from the main menu.
 
 **(In order to proceed with the addition of a new VIM, it's necessary at least one WIM be registered)**  
 
