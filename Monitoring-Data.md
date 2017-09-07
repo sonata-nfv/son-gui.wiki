@@ -14,7 +14,7 @@ As shown in next figure, the administrator is able to check the performance of t
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/sp_containers.png" width="75%" height="75%" />
 
-Sonata GUI provides a reconfiguration mechanism which gives the user the ability to create new graphs based on metrics of his choice. Is it shown in next figures, user can add a new chart following the steps:
+Sonata GUI provides a reconfiguration mechanism which gives the user the ability to create new graphs based on metrics of his/her choice. Is it shown in next figures, user can add a new chart following the steps:
 
 
 ### a. Click on the 'add chart' button  
