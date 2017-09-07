@@ -16,7 +16,7 @@ Docker >= 1.13
 
 ### Build docker containers
 
-    cd son-monitor
+    cd son-gui
     docker build -t sonata-gui .
 
 ### Run Sonata GUI
