@@ -1,0 +1,1 @@
+GUI is an API management and visualization tool that enables SONATA developers to manage their services throughout their whole lifecycle and enables the Service Platform administrator to provision and monitor platform resources easily and securely.
