@@ -1,1 +1,3 @@
-GUI is an API management and visualization tool that enables SONATA developers to manage their services throughout their whole lifecycle and enables the Service Platform administrator to provision and monitor platform resources easily and securely.
+GUI provides information to the developers and the  Service Platform (SP) administrators, about the deployed Network Services as well as the available resources of the SP. All these information are collected from several components of the SP with a unified and secure way using Gatekeeper's RESTful api. 
+
+  
