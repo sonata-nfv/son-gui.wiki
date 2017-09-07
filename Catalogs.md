@@ -1,5 +1,5 @@
  
-As shown in the following screenshots, the developer/administrator is able to view information about all the available packages and also the deployed Services/Functions in Sonata platform. 
+As shown in the following screenshots about the Catalogue section, the developer/administrator is able to view information about all the available packages and also the deployed Services/Functions in Sonata platform. 
      
 ### 1.  Deployed Services 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/clg_services.png" width="75%" height="75%" />
