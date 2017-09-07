@@ -6,6 +6,8 @@
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM_VIM.png" width="70%" height="70%" />
 
+## Add new WIM
+
 ### 2. Select "Add WIM" button.
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM2.png" width="70%" height="70%" />
