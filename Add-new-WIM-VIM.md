@@ -4,7 +4,7 @@
 
 **(In order to proceed with the addition of a new VIM, it's necessary at least one WIM be registered)**  
 
-<p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM_VIM.png" width="70%" height="70%" />
+<p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/addWIM_VIM1.png" width="70%" height="70%" />
 
 ## Add new WIM
 
