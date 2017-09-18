@@ -7,6 +7,18 @@ GUI presents information about key metrics and key performance indicators (KPIs)
 
 In order to get the more details, the user can choose a KPI box by clicking on it.
 
+### On-boarded packages
+
+<p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/kpis_pkgs.png" width="75%" height="75%" />
+
+### Registered users
+
+<p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/kpis_usrs.png" width="75%" height="75%" />
+
+### Requested web sockets
+
+<p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/kpis_ws.png" width="75%" height="75%" />
+
 ### HTTP KPI   
 
 <p align="center"><img src="https://github.com/sonata-nfv/son-gui/wiki/images/kpi_http.png" width="75%" height="75%" />
